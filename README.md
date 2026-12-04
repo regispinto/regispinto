@@ -1,10 +1,10 @@
 ### Olá, meu nome é Régis! 👋
 
-Nos últimos 22 anos, venho atuando em projetos de difentes segmentos de mercardo, desenvolvendo em Delphi  
-conectado a bancos de dados como Firebird, PostgreSQL, Oracle, MySQL e SQLite.
+Sou desenvolvedor Delphi com mais de 25 anos de experiência em análise e desenvolvimento de sistemas para diferentes segmentos de mercado.
 
-<p>Versões Delphi 7, Delphi XE, Delphi XE2, Delphi XE5, Delphi XE8, Delphi 10.4 e Delphi11</p>
+Ao longo da minha trajetória, desenvolvi e mantive aplicações integradas a bancos de dados relacionais como Firebird, PostgreSQL, Oracle, MySQL e SQLite.
 
+<p>IDEs: Delphi 7, Delphi XE, XE2, XE5, XE8, Delphi 10.4 e atualmente Delphi 11</p>
 <!--
 **regispinto/regispinto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
